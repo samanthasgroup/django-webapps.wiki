@@ -13,7 +13,7 @@
   - "refused to take/join a group" as a separate LogEvent [#494](https://github.com/samanthasgroup/django-webapps/issues/494)
 - Перенос данных из гугл таблиц [#362](https://github.com/samanthasgroup/django-webapps/issues/362)
   - не очень понял какой тут сейчас статус
-- Раобота с задчами, которые доложны совершаться через некоторый промежтуок времени. Например студент не ответил чреез n минут меняем его статус на БЕЗ ОТВЕТА [#447](https://github.com/samanthasgroup/django-webapps/issues/447)
+- Работа с задчами, которые доложны совершаться через некоторый промежтуок времени. Например студент не ответил чреез n минут меняем его статус на БЕЗ ОТВЕТА [#447](https://github.com/samanthasgroup/django-webapps/issues/447)
 - Добавить возможность назаначать одного коориднатора ментором длругого [#504](https://github.com/samanthasgroup/django-webapps/issues/504)
 - Доработки админки Джанго [#506](https://github.com/samanthasgroup/django-webapps/issues/506)
   - Сделать project_status и situational_status только для чтения в профиле Coordinator (все статусы должны устанавливаться через действия)
