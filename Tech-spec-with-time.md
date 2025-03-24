@@ -9,25 +9,25 @@
 
 | Задача | Описание | Оценка |
 |--------|----------|--------|
-| [#319](https://github.com/samanthasgroup/django-webapps/issues/319) | Ошибка в тестах | 2–4 ч |
-| [#473](https://github.com/samanthasgroup/django-webapps/issues/473) | Обновить DRF | 2–3 ч |
-| [#494](https://github.com/samanthasgroup/django-webapps/issues/494) | Отдельное LogEvent для отказа вступить в группу | 1–2 ч |
+| [#319](https://github.com/samanthasgroup/django-webapps/issues/319) | Ошибка в тестах | 3–5 ч |
+| [#473](https://github.com/samanthasgroup/django-webapps/issues/473) | Обновить DRF | 3–4 ч |
+| [#494](https://github.com/samanthasgroup/django-webapps/issues/494) | Отдельное LogEvent для отказа вступить в группу | 2–3 ч |
 
 ### 🧩 Функциональные задачи
 
 | Задача | Описание | Оценка |
 |--------|----------|--------|
-| [#362](https://github.com/samanthasgroup/django-webapps/issues/362) | Перенос данных из Google Таблиц | 4–8 ч |
-| 🟩 [#447](https://github.com/samanthasgroup/django-webapps/issues/447) | Таймеры и статус "Без ответа" | 5–8 ч |
-| 🟩 [#504](https://github.com/samanthasgroup/django-webapps/issues/504) | Назначение координатора ментором | 2–3 ч |
-| [#513](https://github.com/samanthasgroup/django-webapps/issues/513) | LogEvent: студент согласился присоединиться к группе | 1–2 ч |
-| [#514](https://github.com/samanthasgroup/django-webapps/issues/514) | Перенести действия координатора с общего списка | 2–4 ч |
-| — | Актуализировать версии пакетов | 1–2 ч |
-| — | Заменить менеджер пакетов на `uv` | 1 ч |
-| 🟩 (Miro) | Алерт, если пользователь в статусе слишком долго | 4–6 ч |
-| 🟩 (Miro) | Маркировка группы как доступной для донабора | 2–3 ч |
+| [#362](https://github.com/samanthasgroup/django-webapps/issues/362) | Перенос данных из Google Таблиц | 5–9 ч |
+| 🟩 [#447](https://github.com/samanthasgroup/django-webapps/issues/447) | Таймеры и статус "Без ответа" | 6–9 ч |
+| 🟩 [#504](https://github.com/samanthasgroup/django-webapps/issues/504) | Назначение координатора ментором | 3–4 ч |
+| [#513](https://github.com/samanthasgroup/django-webapps/issues/513) | LogEvent: студент согласился присоединиться к группе | 2–3 ч |
+| [#514](https://github.com/samanthasgroup/django-webapps/issues/514) | Перенести действия координатора с общего списка | 3–5 ч |
+| — | Актуализировать версии пакетов | 2–3 ч |
+| — | Заменить менеджер пакетов на `uv` | 1–2 ч |
+| 🟩 (Miro) | Алерт, если пользователь в статусе слишком долго | 5–7 ч |
+| 🟩 (Miro) | Маркировка группы как доступной для донабора | 3–4 ч |
 
-🔹 **Итого (backend функциональность + баги): 22–37 ч**
+🔹 **Итого (backend функциональность + баги): 33–58 ч**
 
 ---
 
@@ -35,11 +35,11 @@
 
 | Задача | Описание | Оценка |
 |--------|----------|--------|
-| [#506](https://github.com/samanthasgroup/django-webapps/issues/506) | Улучшение UI и логов координаторов | 6–10 ч |
-| 🟩 (Miro) | Рабочие дни координатора (возможность указывать отпуск) | 4–6 ч |
-| 🟩 (Miro) | Разделение координаторов по категориям (админка) | 3–5 ч |
+| [#506](https://github.com/samanthasgroup/django-webapps/issues/506) | Улучшение UI и логов координаторов | 7–11 ч |
+| 🟩 (Miro) | Рабочие дни координатора (возможность указывать отпуск) | 5–7 ч |
+| 🟩 (Miro) | Разделение координаторов по категориям (админка) | 4–6 ч |
 
-🔹 **Итого (админка): 13–21 ч**
+🔹 **Итого (админка): 16–24 ч**
 
 ---
 
@@ -47,13 +47,13 @@
 
 | Задача | Описание | Оценка |
 |--------|----------|--------|
-| [#47](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/47) | Добавить тесты для API-клиентов | 3–5 ч |
-| 🟩 [#56](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/56) | Просмотр возрастных групп студентов преподавателем | 2–3 ч |
-| [#147](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/147) | Добавить вопрос о часовом поясе для преподавателей | 1–2 ч |
-| [#235](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/235) | Ошибка определения режима общения | 2–3 ч |
-| 🟩 [#256](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/256) | Добавить пояснение в приветственное сообщение | 0.5–1 ч |
+| [#47](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/47) | Добавить тесты для API-клиентов | 4–6 ч |
+| 🟩 [#56](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/56) | Просмотр возрастных групп студентов преподавателем | 3–4 ч |
+| [#147](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/147) | Добавить вопрос о часовом поясе для преподавателей | 2–3 ч |
+| [#235](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/235) | Ошибка определения режима общения | 3–4 ч |
+| 🟩 [#256](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/256) | Добавить пояснение в приветственное сообщение | 1–2 ч |
 
-🔹 **Итого (bot): 9–14 ч**
+🔹 **Итого (bot): 13–19 ч**
 
 ---
 
@@ -61,11 +61,11 @@
 
 | Задача | Описание | Оценка |
 |--------|----------|--------|
-| 🟩 (Miro) | Добавить поле "иностранный язык" в анкету волонтёра | 1–2 ч |
-| (Miro) | Экспорт результатов тестов для учителя в Excel | 3–5 ч |
-| (Miro) | Уточнение причины отказа от предложения (DECLINED_OFFER) | 2 ч |
+| 🟩 (Miro) | Добавить поле "иностранный язык" в анкету волонтёра | 2–3 ч |
+| (Miro) | Экспорт результатов тестов для учителя в Excel | 4–6 ч |
+| (Miro) | Уточнение причины отказа от предложения (DECLINED_OFFER) | 2–3 ч |
 
-🔹 **Итого (формы и интеграции): 6–9 ч**
+🔹 **Итого (формы и интеграции): 8–12 ч**
 
 ---
 
@@ -89,10 +89,9 @@
 
 | Компонент | Время |
 |-----------|--------|
-| Django Backend | 22–37 ч |
-| Django Admin | 13–21 ч |
-| Telegram Bot | 9–14 ч |
-| Формы и интеграции | 6–9 ч |
-| **ИТОГО** | **~50–81 ч** |
-| **Средняя оценка** | **≈ 70 часов** ✅ |
-
+| Django Backend | 33–58 ч |
+| Django Admin | 16–24 ч |
+| Telegram Bot | 13–19 ч |
+| Формы и интеграции | 8–12 ч |
+| **ИТОГО** | **~70–113 ч** |
+| **Средняя оценка** | **≈ 80 часов** ✅ |
