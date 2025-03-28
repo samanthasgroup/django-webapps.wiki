@@ -14,17 +14,18 @@
 
 ### 🧩 Функциональные задачи
 
-| Задача | Описание |
-|--------|----------|
-| [#362](https://github.com/samanthasgroup/django-webapps/issues/362) | Перенос данных из Google Таблиц |
-| 🟩 [#447](https://github.com/samanthasgroup/django-webapps/issues/447) | Таймеры и статус "Без ответа" |
-| 🟩 [#504](https://github.com/samanthasgroup/django-webapps/issues/504) | Назначение координатора ментором |
-| [#513](https://github.com/samanthasgroup/django-webapps/issues/513) | LogEvent: студент согласился присоединиться к группе |
-| [#514](https://github.com/samanthasgroup/django-webapps/issues/514) | Перенести действия координатора с общего списка |
-| — | Актуализировать версии пакетов |
-| — | Заменить менеджер пакетов на `uv` |
-| 🟩 (Miro) | Алерт, если пользователь в статусе слишком долго |
-| 🟩 (Miro) | Маркировка группы как доступной для донабора |
+| Статус | Задача | Описание | Комментарий |
+|--------|--------|----------|-------------|
+|        | [#362](https://github.com/samanthasgroup/django-webapps/issues/362) | Перенос данных из Google Таблиц | |
+| 🟩     | [#447](https://github.com/samanthasgroup/django-webapps/issues/447) | Таймеры и статус "Без ответа" | |
+| 🟩     | [#504](https://github.com/samanthasgroup/django-webapps/issues/504) | Назначение координатора ментором | |
+|        | [#513](https://github.com/samanthasgroup/django-webapps/issues/513) | LogEvent: студент согласился присоединиться к группе | |
+|        | [#514](https://github.com/samanthasgroup/django-webapps/issues/514) | Перенести действия координатора с общего списка | |
+|        | — | Актуализировать версии пакетов | |
+| ✅     | — | Заменить менеджер пакетов на `uv` | Заменён poetry на uv: обновлены команды и окружения для Django и бота, обновлены readme файлы |
+| 🟩     | (Miro) | Алерт, если пользователь в статусе слишком долго | |
+| 🟩     | (Miro) | Маркировка группы как доступной для донабора | |
+
 
 ---
 
