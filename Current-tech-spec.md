@@ -1,5 +1,12 @@
 # 📋 Техническое задание: Samantha Project
 
+## 🗂️ Легенда
+
+- 🟩 — **Приоритетная задача**
+- ✅ — **Завершено**
+- ❌ — **Отменено**
+- (пусто) — В процессе или не начато
+
 ---
 
 ## 🛠 Django Backend
@@ -43,7 +50,7 @@
 | Статус | Задача | Описание | Комментарий |
 |--------|--------|----------|-------------|
 |        | [#47](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/47) | Добавить тесты для API-клиентов | |
-| 🟩     | [#56](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/56) | Просмотр возрастных групп студентов преподавателем | |
+| ❌     | [#56](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/56) | Просмотр возрастных групп студентов преподавателем | Возможность для просмотра возрастных групп итд есть в админке|
 |        | [#147](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/147) | Добавить вопрос о часовом поясе для преподавателей | |
 |        | [#235](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/235) | Ошибка определения режима общения | |
 | 🟩     | [#256](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/256) | Добавить пояснение в приветственное сообщение | |
@@ -69,20 +76,3 @@
 |        | Проверка приоритетов и актуализация задач в бэклоге |
 |        | Обновление документации, презентация новых фич |
 
----
-
-## 🟩 Приоритетные задачи 
-
-| Раздел | Задача |
-|--------|--------|
-| Backend | [Таймеры и статус "Без ответа"](https://github.com/samanthasgroup/django-webapps/issues/447) |
-| Backend | [Назначение координатора ментором](https://github.com/samanthasgroup/django-webapps/issues/504) |
-| Backend | [Алерт по статусам](#-django-backend) |
-| Backend | [Маркировка группы для донабора](#-django-backend) |
-| Админка | [Рабочие дни координатора](#-админка-django) |
-| Админка | [Категории координаторов](#-админка-django) |
-| Bot | [Возрастные группы студентов](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/56) |
-| Bot | [Приветственное сообщение](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/256) |
-| Формы | [Поле "иностранный язык" в анкете](#-формы-и-интеграции) |
-
----
