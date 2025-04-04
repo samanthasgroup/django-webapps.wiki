@@ -76,7 +76,7 @@
 | ✅     | —      | Отключение Chatwoot | [#339](https://github.com/samanthasgroup/samanthas-telegram-bot/pull/339) |
 | ✅     | —      | Исправление багов | - Ошибка в ходе начальной регистрации учителя [#340](https://github.com/samanthasgroup/samanthas-telegram-bot/pull/340)<br>- Фикс для custom context type [#339](https://github.com/samanthasgroup/samanthas-telegram-bot/pull/339) |
 |        | [#47](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/47) | Добавить тесты для API-клиентов | |
-| ❌     | [#56](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/56) | Просмотр возрастных групп студентов преподавателем | Возможность для просмотра возрастных групп итд есть в админке |
+| ✅     | [#56](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/56) | Просмотр возрастных групп студентов преподавателем | Добавлена возможность в конце заполнения анкеты править в том числе и возростные гуроппы |
 |        | [#147](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/147) | Добавить вопрос о часовом поясе для преподавателей | |
 |        | [#235](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/235) | Ошибка определения режима общения | |
 | 🟩     | [#256](https://github.com/samanthasgroup/samanthas-telegram-bot/issues/256) | Добавить пояснение в приветственное сообщение | |
