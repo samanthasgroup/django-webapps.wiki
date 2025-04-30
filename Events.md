@@ -43,29 +43,41 @@
 | Banned from the project        |     Исключен из проекта (не должно быть возможности снова попасть в проект) (схоже с Expelled у координаторов — может, есть смысл одинаково назвать или нет?)     |          | 
 | All access revoked, accounts closed       |     Отозвали доступ к Notion, Google account, Canva (если была)    |          | 
 
-| Событие                                                           | Коммент  |Триггер |
-|--------------------------------------------------------------------|----------|----------|
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
-|         |         |          |
+| Событие                    | Коммент | Триггер |
+|----------------------------|---------|---------|
+| REGISTERED                 |         |         |
+| AWAITING_OFFER            |         |         |
+| GROUP_OFFERED             |         |         |
+| ACCEPTED_OFFER            |         |         |
+| VALIDATED                 |         |         |
+| DECLINED_OFFER            |         |         |
+| TENTATIVE_GROUP_DISCARDED |         |         |
+| GROUP_CONFIRMED           |         |         |
+| STUDY_START               |         |         |
+| HOSTED_SPEAKING_CLUB      |         |         |
+| REQUESTED_TRANSFER        |         |         |
+| TRANSFERRED               |         |         |
+| TRANSFER_CANCELED         |         |         |
+| LEFT_PREMATURELY          |         |         |
+| FINISHED_AND_LEAVING      |         |         |
+| FINISHED_AND_STAYING      |         |         |
+| EXPELLED                  |         |         |
+| ACCESS_REVOKED            |         |         |
+| GROUP_ABORTED             |         |         |
+| GROUP_FINISHED            |         |         |
+| GONE_ON_LEAVE             |         |         |
+| RETURNED_FROM_LEAVE       |         |         |
+
+
+
 Вопросы:
 1. Мы можем сделать роли преподавателям? Например, методист, учитель замены, преподаватель спикингов и т. д. Или такие роли/тэги можно на лету делать? Они ни на что не влияют, просто для информации.
 2. В отпуске — возможно добавить новый статус "в длительном отпуске" (On pause). В условиях дефицита учителей, это может быть полезно, чтобы связываться с такими, кто не совсем закончил участие, а просто взял паузу.
 3. Тот же вопрос с триггерами.
 
-## События учеников
+## События и статусы учеников
 
-| Событие                                                            | Коммент  |Триггер |
+| Статус                                                           | Коммент  |Триггер |
 |--------------------------------------------------------------------|----------|----------|
 |  Requires oral interview |    Нужна встреча с учителем (когда совсем неясно, что с уровнем языка)    |         |
 | Not studying, waiting for a group  |   Попал в базу, ждет, когда распределят в группу     |          |
@@ -74,6 +86,31 @@
 | Left the project prematurely |    Ушел до окончания работы группы     |          |
 | Completed the course and left the project |     Группа ученика закончила занятия    |          |
 | Banned from the project |     Исключен из проекта (не должно быть возможности снова попасть в проект)    |          |
+
+| Событие                    | Коммент | Триггер |
+|----------------------------|---------|---------|
+| REGISTERED                 |         |         |
+| AWAITING_OFFER            |         |         |
+| GROUP_OFFERED             |         |         |
+| ACCEPTED_OFFER            |         |         |
+| DECLINED_OFFER            |         |         |
+| TENTATIVE_GROUP_DISCARDED |         |         |
+| GROUP_CONFIRMED           |         |         |
+| STUDY_START               |         |         |
+| MISSED_CLASS_NOTIFIED     |         |         |
+| MISSED_CLASS_SILENTLY     |         |         |
+| REQUESTED_TRANSFER        |         |         |
+| TRANSFERRED               |         |         |
+| TRANSFER_CANCELED         |         |         |
+| LEFT_PREMATURELY          |         |         |
+| EXPELLED                  |         |         |
+| FINISHED_AND_LEAVING      |         |         |
+| GROUP_ABORTED             |         |         |
+| GROUP_FINISHED            |         |         |
+| GONE_ON_LEAVE             |         |         |
+| RETURNED_FROM_LEAVE       |         |         |
+
+
 
 Вопросы:
 1. Не поняла про On leave для ученика — не лишний?
@@ -87,6 +124,18 @@
 | Working, everything is OK     |    Группа работает    |          | 
 | Finished prematurely  |    Закончила работать раньше 4 месяцев     |          |
 | Finished (completed the course) |    Тут completed the course далеко не для всех групп. Просто считаем, что 4 месяца и больше прозанималась, значит этот статус.     |          |
+
+| Событие                          | Коммент | Триггер |
+|----------------------------------|---------|---------|
+| FORMED                           |         |         |
+| CONFIRMED                        |         |         |
+| STARTED                          |         |         |
+| ABORTED                          |         |         |
+| FINISHED                         |         |         |
+| COORDINATOR_REQUESTED_TRANSFER   |         |         |
+| STUDENT_REQUESTED_TRANSFER       |         |         |
+| TEACHER_REQUESTED_SUBSTITUTION  |         |         |
+
 
 Вопросы
 1. Совсем не поняла, что такое Pending, может, что-то связанное с работой алгоритма предполагалось?
